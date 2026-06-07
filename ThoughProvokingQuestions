@@ -1,0 +1,20 @@
+1) What data types did you use for the hero's internal variables? Could other types have functioned as well?
+
+I used the string and int data types for simplicity. Int was used for
+strength and courage while string was used for the heros name. Instead of
+using int I could have easily used data types such as double if I wanted to
+have decimal points but the int datatype was much more simple and organized.
+
+2) How easy would it be for you to expand your code, giving your hero new stats and things they can do?
+
+It would be very easy for me to expand my code as all i'd have to do is add
+new variables for the different stats and add new functions for things I
+could do. Everything is neatly organized and seperated making it easy to
+add such things.
+
+3) This is a framework that could be used as part of a game. Is there
+anything that feels like it's missing? Any obvious expansions you would
+make to this code?
+
+Some obvious expansions I'd make are adding items with different stats to
+compliment the hero and enemies that the heros can fight on the quests.
